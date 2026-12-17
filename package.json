@@ -1,0 +1,6 @@
+{
+  "private": true,
+  "devDependencies": {
+    "zenn-cli": "0.5.20"
+  }
+}
